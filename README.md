@@ -1,36 +1,109 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Roll Republic
 
-## Getting Started
+A premium, mobile-responsive storefront for **Roll Republic**, a global stuffed-flatbread roll brand.
 
-First, run the development server:
+**Tagline:** Wrap the World. One Roll at a Time.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+The site is a Next.js App Router application with a charcoal / orange / cream identity, sample catalog data, cart persistence, and a demo checkout. It is structured so a backend, Razorpay, customer accounts and an admin dashboard can be added later without rewriting the UI.
+
+## What’s included
+
+- Homepage, menu, product details, roll builder, cart, demo checkout, About and Contact
+- Categories: Indian Classics, Mexican, Asian Fusion, Mediterranean
+- Signature rolls: Paneer Tikka, Chicken Tikka, Mexican Veg, Schezwan Chicken
+- Prices in INR
+- Product search, category/diet filters and sorting
+- Cart management with `localStorage` persistence
+- SEO metadata, JSON-LD, sitemap and robots
+- Accessible navigation, skip link, labels and focus states
+
+## Architecture
+
+```
+app/                  Routes, metadata, sitemap, robots
+components/           Layout, menu, product, builder, cart, checkout, UI
+lib/catalog.ts        Sample catalog (swap for an API later)
+lib/cart-store.tsx    Client cart + localStorage
+lib/builder.ts        Custom roll options and pricing
+lib/payments/demo.ts  Demo payment methods; Razorpay adapter goes here
+lib/api/client.ts     Future HTTP client
+types/                Shared TypeScript models
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Current data flow:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Catalog pages read from `lib/catalog.ts`.
+2. Cart state lives in React context and syncs to `localStorage`.
+3. Checkout creates a demo order only. No payment is captured.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Future backend path:
 
-## Learn More
+1. Point catalog reads at `NEXT_PUBLIC_API_BASE_URL`.
+2. Replace `lib/payments/demo.ts` with a Razorpay order + verification flow.
+3. Add authenticated account routes and an `/admin` dashboard behind the same types.
 
-To learn more about Next.js, take a look at the following resources:
+## Local development
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install
+npm run dev
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Open [http://localhost:3000](http://localhost:3000).
 
-## Deploy on Vercel
+## Production build
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+npm run build
+npm start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Deploy to GitHub
+
+This project lives in its own folder, separate from other local repositories.
+
+```bash
+cd /Users/amarpandey/gitlocal/roll-republic
+git add .
+git commit -m "Launch the Roll Republic storefront"
+gh repo create roll-republic --public --source=. --remote=origin --push
+```
+
+If the GitHub CLI is not available:
+
+1. Create an empty repository named `roll-republic` on GitHub.
+2. Then run:
+
+```bash
+git remote add origin https://github.com/<your-username>/roll-republic.git
+git branch -M main
+git push -u origin main
+```
+
+## Deploy to Vercel
+
+1. Go to [https://vercel.com/new](https://vercel.com/new).
+2. Import the `roll-republic` GitHub repository.
+3. Keep the default Next.js settings:
+   - Framework: Next.js
+   - Build command: `npm run build`
+   - Output: managed by Vercel
+4. Add environment variables if needed:
+   - `NEXT_PUBLIC_SITE_URL` = your production URL, for example `https://roll-republic.vercel.app`
+5. Deploy.
+
+Vercel will rebuild on every push to the connected branch.
+
+### Optional Vercel CLI
+
+```bash
+npm i -g vercel
+vercel
+vercel --prod
+```
+
+## Notes
+
+- Food photography is loaded from Unsplash and optimized by `next/image`.
+- Checkout, contact and payment are demonstrations.
+- Do not commit real Razorpay secrets. Use Vercel environment variables when payments go live.
