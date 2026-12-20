@@ -5,7 +5,7 @@ export const siteConfig = {
     "Tumul's Rolls Republic is a global stuffed-flatbread roll kitchen. Indian classics, Mexican heat, Asian fusion and Mediterranean herbs, wrapped fresh and priced in INR.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://roll-republic.vercel.app",
   locale: "en_IN",
-  phone: "+91 80 4123 7788",
+  phone: "+91 80 12345678",
   email: "hello@rollrepublic.example",
-  address: "12, 100 Feet Road, Indiranagar, Bengaluru 560038",
+  address: "Bannerghatta Road",
 };
