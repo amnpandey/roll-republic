@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 const kitchens = [
-  { city: "Bengaluru", detail: "Indiranagar flagship · Open 11:00–23:30" },
+  { city: "Bengaluru", detail: "Bannerghatta Road flagship · Open 11:00–23:30" },
   { city: "Mumbai", detail: "Bandra West · Open 12:00–00:00" },
   { city: "Delhi NCR", detail: "Cyber Hub · Open 11:30–23:00" },
 ];

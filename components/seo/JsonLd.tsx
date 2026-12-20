@@ -13,9 +13,8 @@ export function JsonLd() {
     telephone: siteConfig.phone,
     address: {
       "@type": "PostalAddress",
-      streetAddress: "12, 100 Feet Road, Indiranagar",
+      streetAddress: siteConfig.address,
       addressLocality: "Bengaluru",
-      postalCode: "560038",
       addressCountry: "IN",
     },
     hasMenu: {
