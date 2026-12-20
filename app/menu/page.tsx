@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 export const metadata: Metadata = {
   title: "Menu",
   description:
-    "Browse Roll Republic rolls across Indian Classics, Mexican, Asian Fusion and Mediterranean. Filter, search and order in INR.",
+    "Browse Tumul's Rolls Republic rolls across Indian Classics, Mexican, Asian Fusion and Mediterranean. Filter, search and order in INR.",
 };
 
 export default function MenuPage() {

@@ -20,7 +20,7 @@ export default function Icon() {
           borderRadius: 32,
         }}
       >
-        RR
+        TR
       </div>
     ),
     size,

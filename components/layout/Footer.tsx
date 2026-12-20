@@ -38,7 +38,7 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-white/8 px-4 py-5 text-center text-xs text-cream/45">
-        © 2026 Roll Republic. Demo storefront. Prices in INR.
+        © 2026 Tumul&apos;s Rolls Republic. Demo storefront. Prices in INR.
       </div>
     </footer>
   );

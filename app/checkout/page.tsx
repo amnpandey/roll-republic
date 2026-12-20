@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
   title: "Checkout",
-  description: "Demo checkout for Roll Republic. No live payment is processed.",
+  description: "Demo checkout for Tumul's Rolls Republic. No live payment is processed.",
 };
 
 export default function CheckoutPage() {

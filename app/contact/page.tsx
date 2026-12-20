@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Contact Roll Republic for catering, feedback or kitchen partnerships.",
+  description: "Contact Tumul's Rolls Republic for catering, feedback or kitchen partnerships.",
 };
 
 const kitchens = [

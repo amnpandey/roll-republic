@@ -4,7 +4,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 
 export const metadata: Metadata = {
   title: "Cart",
-  description: "Review your Roll Republic order. Cart items persist in this browser.",
+  description: "Review your Tumul's Rolls Republic order. Cart items persist in this browser.",
 };
 
 export default function CartPage() {

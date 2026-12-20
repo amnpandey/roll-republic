@@ -29,6 +29,7 @@
   --color-muted: var(--muted);
   --font-sans: var(--font-outfit);
   --font-display: var(--font-fraunces);
+  --font-brand: var(--font-bebas);
 }
 
 * {
@@ -58,6 +59,10 @@ body {
 
 .font-display {
   font-family: var(--font-fraunces), serif;
+}
+
+.font-brand {
+  font-family: var(--font-bebas), sans-serif;
 }
 
 .grain {

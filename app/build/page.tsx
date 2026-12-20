@@ -5,7 +5,7 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 export const metadata: Metadata = {
   title: "Build a Roll",
   description:
-    "Customise a Roll Republic wrap: choose the bread, filling, sauces, crunch and finish. Live INR pricing.",
+    "Customise a Tumul's Rolls Republic wrap: choose the bread, filling, sauces, crunch and finish. Live INR pricing.",
 };
 
 export default function BuildPage() {

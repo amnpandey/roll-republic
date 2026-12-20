@@ -7,7 +7,7 @@ import { unsplash } from "@/lib/images";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "The Roll Republic story: a Bengaluru kitchen wrapping global flavours into stuffed flatbreads.",
+    "The Tumul's Rolls Republic story: a Bengaluru kitchen wrapping global flavours into stuffed flatbreads.",
 };
 
 const values = [
@@ -33,7 +33,7 @@ export default function AboutPage() {
           <SectionHeading
             eyebrow="Our story"
             title="A kathi roll left Bengaluru and came back with a passport."
-            copy="Roll Republic started as a late-night counter in Indiranagar. The brief was simple: keep the wrap Indian, let the fillings travel, and make ordering feel like a modern food brand rather than a laminated menu."
+            copy="Tumul's Rolls Republic started as a late-night counter in Indiranagar. The brief was simple: keep the wrap Indian, let the fillings travel, and make ordering feel like a modern food brand rather than a laminated menu."
             as="h1"
           />
           <div className="mt-8">

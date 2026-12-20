@@ -45,15 +45,15 @@ export default function HomePage() {
       <section className="grain relative overflow-hidden">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 py-16 md:grid-cols-2 md:px-6 md:py-24">
           <div className="reveal">
-            <p className="text-xs font-semibold uppercase tracking-[0.32em] text-orange">
-              Global stuffed flatbread
+            <p className="text-xs font-semibold tracking-[0.18em] text-orange">
+              Welcome to Tumul&apos;s Roll Republic
             </p>
             <h1 className="font-display mt-5 text-5xl leading-[0.95] text-cream md:text-7xl">
               Wrap the World.
               <span className="mt-2 block text-orange">One Roll at a Time.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-8 text-cream/70">
-              Roll Republic takes the Indian kathi roll and sends it travelling:
+              Tumul&apos;s Rolls Republic takes the Indian kathi roll and sends it travelling:
               tandoor classics, Mexican crunch, Asian fire and Mediterranean
               herbs, all priced in INR and built for the city.
             </p>
